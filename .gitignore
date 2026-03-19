@@ -1,0 +1,6 @@
+node_modules/
+*.js
+!mf-attendance-csv-import.user.js
+.DS_Store
+*.log
+mf-kintai
